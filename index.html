@@ -56,18 +56,40 @@
       </div>
 
       <div class="container hero-inner">
-        <!-- <p class="eyebrow"><span class="dot"></span> Web Developer · Kathmandu</p> -->
-        <h1 class="hero-title">
-          Karan <em>Chaudhary</em>
-          <span class="hero-role">Building <span class="rotator" id="rotator">responsive web interfaces</span></span>
-        </h1>
-        <p class="lead">
-          I turn design concepts and wireframes into clean, responsive websites that look great and
-          work smoothly on every device, built with <strong>JavaScript</strong>, <strong>Sass</strong> and <strong>React JS</strong>.
-        </p>
-        <div class="hero-cta">
-          <a href="#projects" class="btn">See My Work <span class="arrow">→</span></a>
-          <a href="#contact" class="btn btn-outline">Let's Talk</a>
+        <div class="hero-copy">
+          <!-- <p class="eyebrow"><span class="dot"></span> Web Developer · Kathmandu</p> -->
+          <h1 class="hero-title">
+            Karan <em>Chaudhary</em>
+            <span class="hero-role">Building <span class="rotator" id="rotator">responsive web interfaces</span></span>
+          </h1>
+          <p class="lead">
+            I turn design concepts and wireframes into clean, responsive websites that look great and
+            work smoothly on every device, built with <strong>JavaScript</strong>, <strong>Sass</strong> and <strong>React JS</strong>.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">See My Work <span class="arrow">→</span></a>
+            <a href="#contact" class="btn btn-outline">Let's Talk</a>
+          </div>
+        </div>
+
+        <!-- Decorative code card (repeats info found elsewhere on the page) -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="code-card">
+            <div class="code-bar"><i></i><i></i><i></i><span>developer.js</span></div>
+<pre><span class="tk-k">const</span> developer = {
+  <span class="tk-p">name</span>: <span class="tk-s">"Karan Chaudhary"</span>,
+  <span class="tk-p">role</span>: <span class="tk-s">"Web Developer"</span>,
+  <span class="tk-p">based</span>: <span class="tk-s">"Kathmandu"</span>,
+  <span class="tk-p">stack</span>: [<span class="tk-s">"JS"</span>, <span class="tk-s">"Sass"</span>, <span class="tk-s">"React"</span>],
+  <span class="tk-p">focus</span>: <span class="tk-s">"responsive UI"</span>,
+};
+<span class="tk-m">// always learning something new</span></pre>
+          </div>
+          <span class="float-chip chip-1"><span class="live-dot"></span>Linear Web Solutions</span>
+          <span class="float-chip chip-2">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg>
+            Kathmandu
+          </span>
         </div>
 
         <a href="#about" class="scroll-cue" aria-label="Scroll down">
@@ -382,6 +404,7 @@
   </main>
 
   <footer class="footer">
+    <div class="footer-mark" aria-hidden="true">Karan Chaudhary</div>
     <div class="container footer-inner">
       <p>© <span id="year"></span> Karan Chaudhary. All rights reserved.</p>
       <a href="#home" class="to-top" aria-label="Back to top">↑ Back to top</a>
